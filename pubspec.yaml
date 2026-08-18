@@ -1,0 +1,12 @@
+name: jas_video_player_pro_max
+description: JasVideoPlayerProMax
+publish_to: 'none'
+version: 0.2.0+1
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.9
+flutter:
+  uses-material-design: true
